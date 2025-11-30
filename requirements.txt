@@ -1,0 +1,23 @@
+# MCP
+fastmcp
+fastapi
+
+# LangChain (stable trio)
+langchain
+langchain-community
+langchain-core
+langchain-chroma
+
+# Embeddings + RAG dependencies
+chromadb
+sentence-transformers
+transformers
+torch
+pypdf
+
+# Utils
+httpx
+python-dotenv
+tiktoken
+typing-extensions
+uvicorn
