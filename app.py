@@ -139,16 +139,20 @@ async def index(_):
     </div>
 
     <div class="panel"><h2>Solution</h2>
-        <p>FalconPrep turns the documentation into structured MCP tools so AI agents can compute requirements, costs, hazards, and timelines.</p>
+        <p>FalconPrep turns the documentation into structured MCP tools so AI agents can compute requirements, costs, hazards, timelines, and orbital dynamics.</p>
     </div>
 
     <div class="panel"><h2>Core Tools</h2>
         <ul>
             <li>check_plate_fit</li>
             <li>classify_hazard</li>
-            <li>estimate_cost</li>
-            <li>lookup_standard</li>
-            <li>generate_report</li>
+            <li>calculate_launch_cost</li>
+            <li>get_launch_requirements</li>
+            <li>required_documents</li>
+            <li>timeline_check</li>
+            <li>fetch_gp_data_tool</li>
+            <li>propagate_orbit_tool</li>
+            <li>collision_check_tool</li>
         </ul>
     </div>
 

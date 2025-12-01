@@ -21,3 +21,4 @@ python-dotenv
 tiktoken
 typing-extensions
 uvicorn
+sgp4
